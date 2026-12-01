@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Bedrock Logo</title>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* Bedrock Accounting Services logo, same proportions as on the flyer.
+   Variant is chosen by the URL hash: #colour (default) or #white. Background stays transparent. */
+:root{--ink:#0e1d45;--ink-soft:#4a5878;--accent:#1f4fd1;--navy:#0b2a7a;--sky:#6f9bf2;
+--serif:"Source Serif 4",Georgia,serif;--sans:"Public Sans",Helvetica,Arial,sans-serif}
+html,body{margin:0;background:transparent}
+.logo{display:inline-flex;align-items:center;gap:4mm;padding:5mm;font-family:var(--sans)}
+.mark{width:15mm;height:15mm;display:block}
+.name{font-family:var(--serif);font-weight:600;font-size:22pt;line-height:1;color:var(--ink)}
+.sub{display:block;font-family:var(--sans);font-weight:600;font-size:8.5pt;letter-spacing:.14em;color:var(--ink-soft);margin-top:1.5mm}
+.b1{fill:var(--navy)}.b2{fill:var(--accent)}.b3{fill:var(--sky)}
+/* White version for dark backgrounds */
+.white .name,.white .sub{color:#ffffff}
+.white .b1{fill:#ffffff}.white .b2{fill:#6f9bf2}.white .b3{fill:#b9cdf9}
+</style></head><body>
+<div class="logo" id="logo">
+  <svg class="mark" viewBox="0 0 34 34" aria-hidden="true">
+    <rect class="b1" x="3" y="22" width="28" height="7" rx="1.5"/>
+    <rect class="b2" x="7" y="14" width="20" height="6" rx="1.5"/>
+    <rect class="b3" x="11" y="6" width="12" height="6" rx="1.5"/>
+  </svg>
+  <div class="name">Bedrock<span class="sub">ACCOUNTING SERVICES</span></div>
+</div>
+<script>
+  if (location.hash === '#white') document.getElementById('logo').classList.add('white');
+</script>
+</body></html>
